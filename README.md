@@ -164,7 +164,7 @@ Here's what a typical mining session looks like:
 ### 1. Clone and configure
 
 ```bash
-git clone https://github.com/YOUR_USER/casini.git
+git clone https://github.com/recorner/casini.git
 cd casini
 
 # Generate RPC credentials
