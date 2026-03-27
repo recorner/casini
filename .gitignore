@@ -1,0 +1,20 @@
+# Secrets — NEVER commit
+.env
+
+# Data volumes (managed by Docker)
+bitcoin-data/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.pyc
+*.bak
